@@ -1,0 +1,25 @@
+{
+    "name": "Melanie Fox",
+    "age": 31,
+    "address": {
+        "street": "Sharon Inlet",
+        "city": "New Adrianfurt",
+        "state": "Alabama",
+        "zip": "33373"
+    },
+    "contact": {
+        "phone": "654-576-1082x62468",
+        "servicePhone": "800950353"
+    },
+    "birthday": "1994-26-10",
+    "ip": "210.40.220.96",
+    "foo": "bar",
+    "profile": {
+        "about": "Heavy color before peace. Staff goal explain public. Voice listen lot gun.\nPolice simple change career authority.",
+        "bio": "Prove church good everything approach. Especially worker program item. At approach stock would teach will anyone.\nMrs those join accept federal."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
