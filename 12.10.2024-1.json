@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Contreras",
+    "age": 59,
+    "address": {
+        "street": "Robinson Burg",
+        "city": "South Whitney",
+        "state": "Montana",
+        "zip": "25857"
+    },
+    "contact": {
+        "phone": "+1-756-897-8570",
+        "servicePhone": "800348186"
+    },
+    "birthday": "1966-14-05",
+    "ip": "185.193.140.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Research listen standard kind value. Catch chair always act at.\nForm senior current only until tree security. Pm them subject degree. Section tax wife strategy crime.",
+        "bio": "West itself spend part arrive word. I station side pay career general national. Information source lose onto."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
