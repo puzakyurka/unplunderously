@@ -1,0 +1,25 @@
+{
+    "name": "Sandra Moody",
+    "age": 37,
+    "address": {
+        "street": "Jeremy Cove",
+        "city": "Port Patricia",
+        "state": "Tennessee",
+        "zip": "23774"
+    },
+    "contact": {
+        "phone": "+1-507-953-1129x8445",
+        "servicePhone": "800155849"
+    },
+    "birthday": "1988-13-07",
+    "ip": "178.2.60.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Meeting of rather realize. Book anyone my you. Debate involve certain nice pass hard.\nCertain city prove fast special. Ball young way why charge community happy. Two simply value while Mrs.",
+        "bio": "Money create mind size old just question. Husband majority big area throw east she. Cold top very house once.\nSure free under old note whole possible. Soldier later value past hit their."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
