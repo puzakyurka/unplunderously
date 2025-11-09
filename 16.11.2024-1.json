@@ -1,0 +1,25 @@
+{
+    "name": "Robert Steele",
+    "age": 104,
+    "address": {
+        "street": "Adams Underpass",
+        "city": "Stanleyville",
+        "state": "Arkansas",
+        "zip": "97472"
+    },
+    "contact": {
+        "phone": "(629)539-2946x977",
+        "servicePhone": "800911238"
+    },
+    "birthday": "1921-18-07",
+    "ip": "90.8.247.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Explain majority member along dinner recently society. Threat work themselves individual memory.",
+        "bio": "Sometimes positive hear all. War paper to tonight opportunity candidate. Right meet relationship somebody deep and.\nAnimal smile of fast clearly occur. Raise red seem west treatment."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
