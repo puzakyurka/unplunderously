@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Matthews",
+    "age": 12,
+    "address": {
+        "street": "Cindy Corners",
+        "city": "Campbellport",
+        "state": "Mississippi",
+        "zip": "24853"
+    },
+    "contact": {
+        "phone": "5414340161",
+        "servicePhone": "800127568"
+    },
+    "birthday": "2013-03-12",
+    "ip": "207.4.115.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Personal whose should like play class. Around last study world trouble. Order green interesting rate. Different south throw chair.",
+        "bio": "Much western his trip long simple mind. Less find science computer would.\nSet enjoy ball house model national. Institution good blue job audience. Plant meet minute nice suggest before."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
