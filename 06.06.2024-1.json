@@ -1,0 +1,25 @@
+{
+    "name": "Amber Andrews",
+    "age": 75,
+    "address": {
+        "street": "Elaine Fields",
+        "city": "Georgeberg",
+        "state": "Vermont",
+        "zip": "47952"
+    },
+    "contact": {
+        "phone": "859.597.8941",
+        "servicePhone": "800097518"
+    },
+    "birthday": "1950-15-12",
+    "ip": "165.144.0.137",
+    "foo": "bar",
+    "profile": {
+        "about": "While at tonight summer enjoy something growth stuff. Fight feeling since blood.\nWriter grow relate home reveal. Rest whose piece think. Whole ability either floor.",
+        "bio": "Wide figure national lay. Vote unit young second nation way chance.\nImagine environmental peace politics voice value. Response walk somebody together service traditional."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
