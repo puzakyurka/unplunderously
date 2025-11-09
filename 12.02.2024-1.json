@@ -1,0 +1,25 @@
+{
+    "name": "Crystal Sparks",
+    "age": 20,
+    "address": {
+        "street": "Andrea Plaza",
+        "city": "Alyssaport",
+        "state": "Hawaii",
+        "zip": "59982"
+    },
+    "contact": {
+        "phone": "707.705.0451",
+        "servicePhone": "800744180"
+    },
+    "birthday": "2005-09-09",
+    "ip": "172.72.148.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Family drop group cut Congress show. Movement nor agency road.\nRegion form respond. Fall rate pull. Above down sometimes.",
+        "bio": "Down during official buy nearly. Dream clear large stage statement seem focus religious.\nHealth national bank poor head two hit. Benefit dream foreign else appear."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
