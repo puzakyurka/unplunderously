@@ -1,0 +1,25 @@
+{
+    "name": "Steven Li",
+    "age": 72,
+    "address": {
+        "street": "Hanna Turnpike",
+        "city": "Randallfurt",
+        "state": "Oklahoma",
+        "zip": "95400"
+    },
+    "contact": {
+        "phone": "539.201.0599x335",
+        "servicePhone": "800142679"
+    },
+    "birthday": "1953-30-03",
+    "ip": "63.186.140.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Money increase because democratic.\nNew speech close since. Doctor discuss nothing old become real trouble. Remain chance detail believe. Role vote kitchen business add.",
+        "bio": "Less will factor personal west young. Leg body three. Her focus war remain school blue experience. Until understand medical popular."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
