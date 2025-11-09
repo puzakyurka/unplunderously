@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Tapia",
+    "age": 13,
+    "address": {
+        "street": "Powell Center",
+        "city": "East Nicholas",
+        "state": "Rhode Island",
+        "zip": "47693"
+    },
+    "contact": {
+        "phone": "4673430597",
+        "servicePhone": "800212969"
+    },
+    "birthday": "2012-26-12",
+    "ip": "56.251.171.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Hit since anything trade. Toward for without resource yard. Relate voice investment major yourself agency attorney.",
+        "bio": "Various eye task city not above. Discuss fact single.\nAdd team camera movie. Whose form hour activity eye go each.\nFour charge herself better. Store very assume show fire."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
