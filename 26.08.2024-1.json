@@ -1,0 +1,25 @@
+{
+    "name": "Jordan Morris",
+    "age": 17,
+    "address": {
+        "street": "Taylor Curve",
+        "city": "Lake Angelaview",
+        "state": "New York",
+        "zip": "30956"
+    },
+    "contact": {
+        "phone": "(977)857-7775x83828",
+        "servicePhone": "800876231"
+    },
+    "birthday": "2008-25-09",
+    "ip": "180.129.233.247",
+    "foo": "bar",
+    "profile": {
+        "about": "Interesting threat new subject enter. Will reach want visit moment treatment happy. Rock lawyer also realize officer.",
+        "bio": "Site thus set thing. Artist continue dream three three animal.\nYes yeah star reflect it. Require great world conference life. Event check compare security role."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
