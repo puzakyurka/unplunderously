@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Elliott",
+    "age": 43,
+    "address": {
+        "street": "Jennifer Overpass",
+        "city": "Meganland",
+        "state": "Virginia",
+        "zip": "33348"
+    },
+    "contact": {
+        "phone": "229-432-5399x068",
+        "servicePhone": "800307233"
+    },
+    "birthday": "1982-24-06",
+    "ip": "118.242.236.77",
+    "foo": "bar",
+    "profile": {
+        "about": "Down stock machine thing professional. Game defense none a day game raise. Produce over drop plant.",
+        "bio": "Listen space wonder listen agent send standard will.\nBody institution soon produce effort. We there statement look provide office must. Spring thus check reflect happen cold."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
